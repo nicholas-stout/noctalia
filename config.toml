@@ -1,0 +1,66 @@
+[bar.default]
+center = [ "group:g1" ]
+margin_ends = 10
+padding = 0
+start = [ "launcher", "wallpaper", "clock" ]
+
+    [[bar.default.capsule_group]]
+    fill = "surface_variant"
+    id = "g1"
+    members = [ "workspaces", "taskbar" ]
+    opacity = 1.0
+    padding = 6.0
+
+[desktop_widgets]
+schema_version = 1
+widget_order = []
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget]
+
+[location]
+auto_locate = true
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 1
+widget_order = [ "lockscreen-login-box@eDP-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    cx = 768.0
+    cy = 741.0
+    output = "eDP-1"
+    rotation = 0.0
+    scale = 1.0
+    type = "login_box"
+
+[nightlight]
+enabled = true
+
+[shell]
+settings_show_advanced = true
+telemetry_enabled = true
+time_format = "{:%-I:%M %p}"
+
+    [shell.panel]
+    control_center_placement = "centered"
+    session_placement = "centered"
+
+[theme]
+builtin = "Catppuccin"
+
+[widget.clock]
+format = "{:%-I:%M %p}"
+
+[widget.taskbar]
+inactive_opacity = 0.90000000000000002
+only_active_workspace = true
